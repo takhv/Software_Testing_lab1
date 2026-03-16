@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="тесты класса Spaceship" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.255Z" hostname="DESKTOP-89K76RS" time="0.049">
+  <properties/>
+  <testcase name="удаление члена экипажа" classname="com.softwaretesting.domain.SpaceshipTest" time="0.002"/>
+  <testcase name="добавление нескольких локаций" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="удаление несуществующего члена экипажа (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.002"/>
+  <testcase name="toString возвращает правильное представление" classname="com.softwaretesting.domain.SpaceshipTest" time="0.01"/>
+  <testcase name="добавление нескольких членов экипажа" classname="com.softwaretesting.domain.SpaceshipTest" time="0.0"/>
+  <testcase name="добавление null члена экипажа (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.002"/>
+  <testcase name="сумма расстояний за путешествия" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="добавление дубликата локации (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.002"/>
+  <testcase name="путешествие на ноль световых лет" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="добавление дубликата члена экипажа (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="список локаций неизменяемый" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="добавление null локации (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="добавление члена экипажа" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="добавление локации на корабль" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="путешествие на отрицательное расстояние (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="путешествие на положительное расстояние" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="корабли с одинаковым именем равны" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="создание корабля с пустым именем (исключение)" classname="com.softwaretesting.domain.SpaceshipTest" time="0.002"/>
+  <testcase name="создание корабля с валидным именем" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <testcase name="список экипажа неизменяемый" classname="com.softwaretesting.domain.SpaceshipTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

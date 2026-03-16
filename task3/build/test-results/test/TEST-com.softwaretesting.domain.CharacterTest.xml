@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="тесты класса Character" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.105Z" hostname="DESKTOP-89K76RS" time="0.045">
+  <properties/>
+  <testcase name="создание персонажа с валидными данными" classname="com.softwaretesting.domain.CharacterTest" time="0.005"/>
+  <testcase name="toString возвращает правильное представление" classname="com.softwaretesting.domain.CharacterTest" time="0.005"/>
+  <testcase name="персонаж может выполнять активность" classname="com.softwaretesting.domain.CharacterTest" time="0.0"/>
+  <testcase name="персонажи с одинаковым именем должны быть равны" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="персонажи с одинаковым именем должны иметь одинаковый hashCode" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="перемещение персонажа в null локацию (исключение)" classname="com.softwaretesting.domain.CharacterTest" time="0.002"/>
+  <testcase name="[1] null" classname="com.softwaretesting.domain.CharacterTest" time="0.002"/>
+  <testcase name="[2] " classname="com.softwaretesting.domain.CharacterTest" time="0.002"/>
+  <testcase name="[3]  " classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="[4] &#9;" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="[5] &#10;" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="персонажи с разными именами не должны быть равны" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <testcase name="перемещение персонажа в новую локацию" classname="com.softwaretesting.domain.CharacterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

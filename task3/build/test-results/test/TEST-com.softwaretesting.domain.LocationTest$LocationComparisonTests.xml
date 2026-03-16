@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="тесты сравнения локаций" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.245Z" hostname="DESKTOP-89K76RS" time="0.006">
+  <properties/>
+  <testcase name="локация не равна объекту другого класса" classname="com.softwaretesting.domain.LocationTest$LocationComparisonTests" time="0.001"/>
+  <testcase name="локация не равна null" classname="com.softwaretesting.domain.LocationTest$LocationComparisonTests" time="0.001"/>
+  <testcase name="локация равна самой себе" classname="com.softwaretesting.domain.LocationTest$LocationComparisonTests" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

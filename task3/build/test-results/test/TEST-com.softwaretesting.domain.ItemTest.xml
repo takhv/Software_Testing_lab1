@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="тесты класса Item" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.153Z" hostname="DESKTOP-89K76RS" time="0.031">
+  <properties/>
+  <testcase name="ItemType имеет корректные отображаемые имена" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="создание предмета с null именем (исключение)" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="создание предмета с null типом (исключение)" classname="com.softwaretesting.domain.ItemTest" time="0.002"/>
+  <testcase name="toString возвращает правильное представление" classname="com.softwaretesting.domain.ItemTest" time="0.002"/>
+  <testcase name="предметы с одинаковым именем и типом равны" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="у одинаковых предметов одинаковый hashCode" classname="com.softwaretesting.domain.ItemTest" time="0.002"/>
+  <testcase name="создание предмета с пустым именем (исключение)" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="создание предмета с валидными данными" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="[1] BOOK" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="[2] DRINK" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="[3] PLANT" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="[4] FURNITURE" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="предметы с одинаковым именем но разным типом не равны" classname="com.softwaretesting.domain.ItemTest" time="0.001"/>
+  <testcase name="предметы с разными именами не равны" classname="com.softwaretesting.domain.ItemTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

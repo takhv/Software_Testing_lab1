@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="интеграционные тесты корабля и экипажа" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.305Z" hostname="DESKTOP-89K76RS" time="0.002">
+  <properties/>
+  <testcase name="полный сценарий работы корабля" classname="com.softwaretesting.domain.SpaceshipTest$SpaceshipIntegrationTests" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

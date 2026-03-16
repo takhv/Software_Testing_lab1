@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="тесты класса Location" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-03-13T03:21:40.186Z" hostname="DESKTOP-89K76RS" time="0.058">
+  <properties/>
+  <testcase name="создание локации только с именем" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="создание локации с именем и описанием" classname="com.softwaretesting.domain.LocationTest" time="0.0"/>
+  <testcase name="toString возвращает правильное представление" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="hashCode должен быть одинаковым для локаций с одинаковым именем" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="локации с одинаковым именем должны быть равны" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="[1] Мостик, Главный мостик корабля" classname="com.softwaretesting.domain.LocationTest" time="0.003"/>
+  <testcase name="[2] Каюта, Личная каюта экипажа" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="[3] Лаборатория, Научная лаборатория" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="[4] Столовая, Место для приёма пищи" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="[1] null" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="[2] " classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <testcase name="локации с разными именами не должны быть равны" classname="com.softwaretesting.domain.LocationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
